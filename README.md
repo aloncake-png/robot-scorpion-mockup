@@ -23,6 +23,8 @@ You are a giant robot scorpion. Smash the city, get stronger, and make everybody
 
 **Quick tour:** press 1 twice for a cannon and 3 once for a tail laser. Walk down the road to the capital, cut the bottom out of a tower and watch it fall. Then press H a few times.
 
+**[Read the full walkthrough](WALKTHROUGH.md)**: how it plays, the logic with all the numbers, and how it was made.
+
 ## The idea
 - **One run, one big map, three landmarks to destroy.** Maps are grown by rules, so every run could be a new country. This build uses one of them.
 - **Smashing pays.** Scrap buys parts: seven slots with two choices each, so 128 different finished scorpions.
